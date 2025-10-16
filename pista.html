@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Un misterio del corazón 💌</title>
+  <style>
+    :root{
+      --bg:#fff8f6;
+      --card:#ffffff;
+      --accent:#b33b6c;
+      --muted:#6b6b6b;
+      --shadow: 0 8px 30px rgba(0,0,0,0.08);
+      font-family: "Georgia", "Times New Roman", serif;
+    }
+    body{
+      margin:0;
+      background: linear-gradient(180deg, #fff8f6 0%, #fff0f2 100%);
+      color:#2b2b2b;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      padding:24px;
+    }
+    .card{
+      width:100%;
+      max-width:820px;
+      background:var(--card);
+      border-radius:18px;
+      box-shadow:var(--shadow);
+      padding:28px;
+      box-sizing:border-box;
+      position:relative;
+      overflow:hidden;
+    }
+    header{
+      text-align:center;
+      margin-bottom:20px;
+    }
+    h1{
+      margin:0;
+      font-size:28px;
+      letter-spacing:0.6px;
+      color:var(--accent);
+    }
+    p.lead{
+      margin:8px 0 18px;
+      color:var(--muted);
+      font-size:15px;
+    }
+    .decor{
+      position:absolute;
+      right:-40px;
+      top:-40px;
+      font-size:110px;
+      opacity:0.06;
+      transform:rotate(-20deg);
+    }
+
+    .content{
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:22px;
+    }
+
+    .left{
+      padding:8px 12px;
+    }
+
+    /* foto placeholder */
+    .photo-wrap{
+      border-radius:12px;
+      border:2px dashed rgba(179,59,108,0.25);
+      padding:12px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-height:330px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,245,247,0.6));
+      position:relative;
+    }
+    #photoPlaceholder{
+      max-width:100%;
+      max-height:300px;
+      border-radius:10px;
+      object-fit:cover;
+      display:block;
+    }
+    .photo-instructions{
+      position:absolute;
+      bottom:10px;
+      left:12px;
+      font-size:13px;
+      color:var(--muted);
+      background:rgba(255,255,255,0.7);
+      padding:6px 8px;
+      border-radius:8px;
+      box-shadow:0 3px 10px rgba(0,0,0,0.05);
+    }
+    .upload-btn{
+      display:inline-block;
+      margin-top:10px;
+      font-size:14px;
+      color:#fff;
+      background:var(--accent);
+      padding:8px 12px;
+      border-radius:8px;
+      text-decoration:none;
+      cursor:pointer;
+    }
+
+    /* right column */
+    .right{
+      padding:10px 8px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      text-align:center;
+    }
+    .qr{
+      background:#fff;
+      padding:12px;
+      border-radius:14px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.06);
+      margin-bottom:14px;
+    }
+    .hint{
+      font-family: monospace;
+      background:linear-gradient(90deg, rgba(255,255,255,0.95), rgba(255,250,251,0.95));
+      border-radius:10px;
+      padding:12px;
+      width:100%;
+      box-sizing:border-box;
+      color:#444;
+      font-size:14px;
+      line-height:1.6;
+      box-shadow: inset 0 -2px 0 rgba(0,0,0,0.02);
+    }
+
+    /* morse box */
+    .morse-card{
+      margin-top:16px;
+      background:linear-gradient(180deg,#fffafc,#fff5f8);
+      border:1px solid rgba(179,59,108,0.06);
+      padding:12px;
+      width:100%;
+      border-radius:10px;
+    }
+    .morse-text{
+      font-family: "Courier New", monospace;
+      font-size:17px;
+      letter-spacing:4px;
+      word-spacing:12px;
+      color:#222;
+      user-select:text;
+      line-height:1.7;
+    }
+
+    .reveal-hint{
+      margin-top:10px;
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    footer{
+      margin-top:18px;
+      text-align:center;
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    /* responsive */
+    @media (max-width:820px){
+      .content{ grid-template-columns: 1fr; }
+      .right{ flex-direction:row; gap:10px; justify-content:space-between; align-items:flex-start; }
+      .qr{ margin-bottom:0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card" role="main" aria-labelledby="titulo">
+    <div class="decor">愛 ❤ 福</div>
+
+    <header>
+      <h1 id="titulo">Un misterio del corazón 💌</h1>
+      <p class="lead">El amor es como un enigma... solo quien siente de verdad puede resolverlo.</p>
+    </header>
+
+    <div class="content">
+      <div class="left">
+        <div class="photo-wrap" title="Aquí va la foto de ustedes">
+          <!-- Imagen: reemplaza la URL del src por la foto real o usa el input abajo -->
+          <img id="photoPlaceholder" src="" alt="Tu foto aquí. Sube la foto usando el botón 'Seleccionar foto'." style="display:none;">
+          <div style="text-align:center;">
+            <div style="font-size:18px; color:#b33b6c; margin-bottom:8px;">Tu recuerdo</div>
+            <div style="color:#7a7a7a; font-size:14px;">(aquí aparecerá la foto de ustedes)</div>
+            <div style="margin-top:12px;">
+              <label class="upload-btn">
+                Seleccionar foto
+                <input id="fileInput" type="file" accept="image/*" style="display:none">
+              </label>
+            </div>
+          </div>
+
+          <div class="photo-instructions">
+            Consejo: sube una foto cuadrada (ideal 1200×1200 px). Si no subes, queda el espacio vacío listo.
+          </div>
+        </div>
+
+        <div style="margin-top:18px; border-left:4px solid rgba(179,59,108,0.06); padding-left:14px;">
+          <div style="font-weight:600; color:#b33b6c; font-size:16px;">Mensaje</div>
+          <div style="margin-top:8px; color:#444;">
+            "La respuesta no está en las palabras, sino en lo que sientes cuando ves esto.
+            <br> Sigue el camino del amor... ahí te espera tu próxima pista ❤️"
+          </div>
+        </div>
+      </div>
+
+      <aside class="right">
+        <div class="qr" aria-hidden="false">
+          <!-- QR: apunta al Instagram -> reemplaza el parámetro 'chl' si cambias la cuenta -->
+          <img src="https://chart.googleapis.com/chart?cht=qr&chs=320x320&chl=https://www.instagram.com/just_rotch/&chld=L|1" alt="QR a Instagram" width="240" height="240" style="display:block;border-radius:8px;">
+          <div style="margin-top:8px; font-size:14px; color:#555;">Escanea el código QR</div>
+        </div>
+
+        <div style="width:100%;">
+          <div class="hint">Busca la pista aquí: <strong>este texto contiene un código Morse</strong>. Traduce para saber qué hacer.</div>
+
+          <div class="morse-card" style="margin-top:12px;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div style="font-weight:700; color:#b33b6c;">Código Morse</div>
+              <button id="toggleBtn" style="background:transparent;border:0;color:#b33b6c;cursor:pointer;font-weight:700;">Ocultar</button>
+            </div>
+
+            <!-- Morse: frase "Busca la pista aquí que diga el código Morse" -->
+            <div id="morseBox" class="morse-text" style="margin-top:8px;">
+-... ..- ... -.-. .- / .-.. .- / .--. .. ... - .- / .- --.- ..- .. / --.- ..- . / -.. .. --. .- / . .-.. / -.-. --- -.. .. --. --- / -- --- .-. ... .
+            </div>
+
+            <div class="reveal-hint">Pista: usa una tabla Morse (.- = A, -... = B). Palabras separadas por "/"</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div>Hecho con flores, corazones y un poco de misterio 🌸❤ — ¡suerte descifrando!</div>
+    </footer>
+  </div>
+
+  <script>
+    // toggle mostrar/ocultar morse
+    const morseBox = document.getElementById('morseBox');
+    const toggleBtn = document.getElementById('toggleBtn');
+    let visible = true;
+    toggleBtn.addEventListener('click', () => {
+      visible = !visible;
+      morseBox.style.filter = visible ? 'none' : 'blur(6px)';
+      morseBox.style.userSelect = visible ? 'text' : 'none';
+      toggleBtn.textContent = visible ? 'Ocultar' : 'Mostrar';
+    });
+
+    // cargar foto localmente en el placeholder
+    const fileInput = document.getElementById('fileInput');
+    const photoPlaceholder = document.getElementById('photoPlaceholder');
+    fileInput.addEventListener('change', e => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(ev){
+        photoPlaceholder.src = ev.target.result;
+        photoPlaceholder.style.display = 'block';
+      }
+      reader.readAsDataURL(file);
+    });
+
+    // por defecto mostrar morse como visible (pista)
+    morseBox.style.filter = 'none';
+  </script>
+</body>
+</html>
